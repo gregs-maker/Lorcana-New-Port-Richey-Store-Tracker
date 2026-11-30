@@ -4,6 +4,8 @@ Unofficial community tracker centered on **New Port Richey, Florida**. It collec
 
 The tier estimates use a rolling 52-week (364-day) proxy and the published Standard/Legendary maintenance thresholds. All stores use the same fixed thresholds without first-year proration. Events with fewer than four registered players are treated as not having fired and are excluded from event, ticket, unique-player, and prerelease totals. Events whose registration data cannot be fetched are also excluded rather than assumed to have fired.
 
+The automated GitHub Actions workflow refreshes the Play Hub snapshot on its Monday schedule and can also be run manually from the Actions tab. Scheduled GitHub runs may occasionally be delayed or omitted by GitHub.
+
 ## GitHub Pages setup
 
 Recommended repository name: `Lorcana-New-Port-Richey-Store-Tracker`
