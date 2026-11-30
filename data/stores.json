@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T23:12:44.382Z",
+  "generatedAt": "2026-11-30T21:12:58.061Z",
   "center": {
     "lat": 28.2441768,
     "lng": -82.7192671,
@@ -8,8 +8,8 @@
   "radiusMiles": 40,
   "defaultDisplayRadiusMiles": 20,
   "maxDisplayRadiusMiles": 40,
-  "metricStart": "2025-11-24",
-  "metricEnd": "2026-11-23",
+  "metricStart": "2025-12-01",
+  "metricEnd": "2026-11-30",
   "methodology": {
     "metricWindow": {
       "mode": "rollingDays",
@@ -31,8 +31,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 81,
-        "uniquePlayers": 99,
-        "tickets": 862,
+        "uniquePlayers": 97,
+        "tickets": 866,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -68,7 +68,7 @@
       "metrics": {
         "events": 53,
         "uniquePlayers": 145,
-        "tickets": 710,
+        "tickets": 706,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -102,9 +102,9 @@
       "firstActivity": "2025-06-20T10:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 52,
+        "events": 51,
         "uniquePlayers": 125,
-        "tickets": 557,
+        "tickets": 552,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -220,9 +220,9 @@
       "firstActivity": "2025-11-01T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 46,
-        "uniquePlayers": 321,
-        "tickets": 437,
+        "events": 48,
+        "uniquePlayers": 340,
+        "tickets": 456,
         "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
@@ -240,12 +240,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 4,
+          "events": 2,
           "uniquePlayers": 0,
-          "tickets": 63,
+          "tickets": 44,
           "prereleases": null
         },
-        "path": "4 more events averaging at least 16 tickets."
+        "path": "2 more events averaging at least 22 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -262,7 +262,7 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 55,
-        "uniquePlayers": 95,
+        "uniquePlayers": 96,
         "tickets": 434,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
@@ -302,9 +302,9 @@
       "firstActivity": "2025-06-25T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 49,
-        "uniquePlayers": 63,
-        "tickets": 367,
+        "events": 48,
+        "uniquePlayers": 62,
+        "tickets": 363,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -322,12 +322,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 1,
+          "events": 2,
           "uniquePlayers": 0,
-          "tickets": 133,
+          "tickets": 137,
           "prereleases": null
         },
-        "path": "1 more event averaging at least 133 tickets."
+        "path": "2 more events averaging at least 69 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -344,7 +344,7 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 50,
-        "uniquePlayers": 94,
+        "uniquePlayers": 92,
         "tickets": 322,
         "prereleasesRun": 9,
         "eligiblePrereleases": null
@@ -384,9 +384,9 @@
       "firstActivity": "2026-02-16T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 36,
+        "events": 37,
         "uniquePlayers": 56,
-        "tickets": 303,
+        "tickets": 308,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -404,12 +404,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 14,
+          "events": 13,
           "uniquePlayers": 0,
-          "tickets": 197,
+          "tickets": 192,
           "prereleases": null
         },
-        "path": "14 more events averaging at least 15 tickets."
+        "path": "13 more events averaging at least 15 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -550,7 +550,7 @@
       "metrics": {
         "events": 16,
         "uniquePlayers": 63,
-        "tickets": 181,
+        "tickets": 185,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -570,7 +570,7 @@
         "nextDeficits": {
           "events": 9,
           "uniquePlayers": 0,
-          "tickets": 69,
+          "tickets": 65,
           "prereleases": null
         },
         "path": "9 more events averaging at least 8 tickets."
@@ -589,9 +589,9 @@
       "firstActivity": "2026-07-21T22:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 23,
+        "events": 24,
         "uniquePlayers": 39,
-        "tickets": 173,
+        "tickets": 180,
         "prereleasesRun": 2,
         "eligiblePrereleases": null
       },
@@ -609,12 +609,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 2,
+          "events": 1,
           "uniquePlayers": 0,
-          "tickets": 77,
+          "tickets": 70,
           "prereleases": null
         },
-        "path": "2 more events averaging at least 39 tickets."
+        "path": "1 more event averaging at least 70 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -671,9 +671,9 @@
       "firstActivity": "2025-07-20T19:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 17,
+        "events": 16,
         "uniquePlayers": 85,
-        "tickets": 151,
+        "tickets": 145,
         "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
@@ -691,12 +691,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 8,
+          "events": 9,
           "uniquePlayers": 0,
-          "tickets": 99,
+          "tickets": 105,
           "prereleases": null
         },
-        "path": "8 more events averaging at least 13 tickets."
+        "path": "9 more events averaging at least 12 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -745,47 +745,6 @@
       }
     },
     {
-      "storeId": 1643,
-      "gameStoreId": "8cd50949-962c-491f-97d2-173ca4953562",
-      "name": "For Honor and Glory Comics and Games",
-      "address": "5720 Gall Blvd, ste 2, Zephyrhills, FL, 33542, US",
-      "distanceMiles": 32.5,
-      "firstActivity": "2025-06-21T16:30:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 21,
-        "uniquePlayers": 40,
-        "tickets": 128,
-        "prereleasesRun": 2,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 4,
-          "uniquePlayers": 0,
-          "tickets": 122,
-          "prereleases": null
-        },
-        "path": "4 more events averaging at least 31 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 32013,
       "gameStoreId": "fb7e79b9-03e3-4bb0-be69-66c3f68b954c",
       "name": "House Rules Board game cafe",
@@ -794,9 +753,9 @@
       "firstActivity": "2026-03-28T17:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 16,
+        "events": 17,
         "uniquePlayers": 60,
-        "tickets": 125,
+        "tickets": 129,
         "prereleasesRun": 5,
         "eligiblePrereleases": null
       },
@@ -814,12 +773,53 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 9,
+          "events": 8,
           "uniquePlayers": 0,
-          "tickets": 125,
+          "tickets": 121,
           "prereleases": null
         },
-        "path": "9 more events averaging at least 14 tickets."
+        "path": "8 more events averaging at least 16 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 1643,
+      "gameStoreId": "8cd50949-962c-491f-97d2-173ca4953562",
+      "name": "For Honor and Glory Comics and Games",
+      "address": "5720 Gall Blvd, ste 2, Zephyrhills, FL, 33542, US",
+      "distanceMiles": 32.5,
+      "firstActivity": "2025-06-21T16:30:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 20,
+        "uniquePlayers": 40,
+        "tickets": 123,
+        "prereleasesRun": 2,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 5,
+          "uniquePlayers": 0,
+          "tickets": 127,
+          "prereleases": null
+        },
+        "path": "5 more events averaging at least 26 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -876,9 +876,9 @@
       "firstActivity": "2025-10-26T19:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 15,
+        "events": 16,
         "uniquePlayers": 52,
-        "tickets": 108,
+        "tickets": 112,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -896,12 +896,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 10,
+          "events": 9,
           "uniquePlayers": 0,
-          "tickets": 142,
+          "tickets": 138,
           "prereleases": null
         },
-        "path": "10 more events averaging at least 15 tickets."
+        "path": "9 more events averaging at least 16 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -917,9 +917,9 @@
       "firstActivity": "2026-10-03T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 9,
+        "events": 10,
         "uniquePlayers": 37,
-        "tickets": 91,
+        "tickets": 100,
         "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
@@ -937,12 +937,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 16,
+          "events": 15,
           "uniquePlayers": 0,
-          "tickets": 159,
+          "tickets": 150,
           "prereleases": null
         },
-        "path": "16 more events averaging at least 10 tickets."
+        "path": "15 more events averaging at least 10 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1163,9 +1163,9 @@
       "firstActivity": "2026-11-07T21:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 3,
-        "uniquePlayers": 10,
-        "tickets": 18,
+        "events": 4,
+        "uniquePlayers": 18,
+        "tickets": 30,
         "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
@@ -1183,12 +1183,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 22,
-          "uniquePlayers": 15,
-          "tickets": 232,
+          "events": 21,
+          "uniquePlayers": 7,
+          "tickets": 220,
           "prereleases": null
         },
-        "path": "22 more events averaging at least 11 tickets plus 15 additional unique players."
+        "path": "21 more events averaging at least 11 tickets plus 7 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1360,47 +1360,6 @@
       }
     },
     {
-      "storeId": 64154,
-      "gameStoreId": "df3a7d7b-fb16-48f3-9eab-89c6a17da9b0",
-      "name": "Sunshine Games 13412",
-      "address": "13412 Tele Com Drive, Tampa, FL, 33637, US",
-      "distanceMiles": 24.2,
-      "firstActivity": "2026-10-16T23:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 1,
-        "uniquePlayers": 6,
-        "tickets": 6,
-        "prereleasesRun": 1,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 24,
-          "uniquePlayers": 19,
-          "tickets": 244,
-          "prereleases": null
-        },
-        "path": "24 more events averaging at least 11 tickets plus 19 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 18115,
       "gameStoreId": "06692188-b839-40fa-850a-16be6171267f",
       "name": "Wonder Water Sports Cards comics and Games ",
@@ -1529,6 +1488,47 @@
       "name": "M&M Video Games Tampa",
       "address": "1548 East Fowler Avenue, Tampa, FL, 33612, US",
       "distanceMiles": 21.4,
+      "firstActivity": null,
+      "hasRecordedEvents": false,
+      "metrics": {
+        "events": 0,
+        "uniquePlayers": 0,
+        "tickets": 0,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250,
+          "prereleases": null
+        },
+        "path": "25 more events averaging at least 10 tickets plus 25 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 64154,
+      "gameStoreId": "df3a7d7b-fb16-48f3-9eab-89c6a17da9b0",
+      "name": "Sunshine Games 13412",
+      "address": "13412 Tele Com Drive, Tampa, FL, 33637, US",
+      "distanceMiles": 24.2,
       "firstActivity": null,
       "hasRecordedEvents": false,
       "metrics": {
