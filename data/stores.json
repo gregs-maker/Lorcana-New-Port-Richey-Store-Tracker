@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:12:58.061Z",
+  "generatedAt": "2026-12-07T20:01:00.039Z",
   "center": {
     "lat": 28.2441768,
     "lng": -82.7192671,
@@ -8,8 +8,8 @@
   "radiusMiles": 40,
   "defaultDisplayRadiusMiles": 20,
   "maxDisplayRadiusMiles": 40,
-  "metricStart": "2025-12-01",
-  "metricEnd": "2026-11-30",
+  "metricStart": "2025-12-08",
+  "metricEnd": "2026-12-07",
   "methodology": {
     "metricWindow": {
       "mode": "rollingDays",
@@ -30,9 +30,9 @@
       "firstActivity": "2025-07-05T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 81,
+        "events": 82,
         "uniquePlayers": 97,
-        "tickets": 866,
+        "tickets": 869,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -68,7 +68,7 @@
       "metrics": {
         "events": 53,
         "uniquePlayers": 145,
-        "tickets": 706,
+        "tickets": 703,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -104,7 +104,7 @@
       "metrics": {
         "events": 51,
         "uniquePlayers": 125,
-        "tickets": 552,
+        "tickets": 554,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -138,10 +138,46 @@
       "firstActivity": "2025-07-13T18:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 61,
-        "uniquePlayers": 92,
-        "tickets": 484,
+        "events": 63,
+        "uniquePlayers": 93,
+        "tickets": 500,
         "prereleasesRun": 4,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Legendary",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": null,
+        "nextDeficits": null,
+        "path": "Highest tier reached."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 3439,
+      "gameStoreId": "cc12f2d0-ad34-4b00-81d8-fd69ab62e675",
+      "name": "M.O.E.’S Gaming Emporium",
+      "address": "5372 South Suncoast Boulevard, Homosassa, FL, 34446, US",
+      "distanceMiles": 38.5,
+      "firstActivity": "2025-11-01T22:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 52,
+        "uniquePlayers": 381,
+        "tickets": 491,
+        "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -160,10 +196,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 16,
+          "tickets": 9,
           "prereleases": null
         },
-        "path": "16 more event tickets."
+        "path": "9 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -181,7 +217,7 @@
       "metrics": {
         "events": 53,
         "uniquePlayers": 68,
-        "tickets": 475,
+        "tickets": 467,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -201,51 +237,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 25,
+          "tickets": 33,
           "prereleases": null
         },
-        "path": "25 more event tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 3439,
-      "gameStoreId": "cc12f2d0-ad34-4b00-81d8-fd69ab62e675",
-      "name": "M.O.E.’S Gaming Emporium",
-      "address": "5372 South Suncoast Boulevard, Homosassa, FL, 34446, US",
-      "distanceMiles": 38.5,
-      "firstActivity": "2025-11-01T22:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 48,
-        "uniquePlayers": 340,
-        "tickets": 456,
-        "prereleasesRun": 6,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Standard",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Legendary",
-        "nextDeficits": {
-          "events": 2,
-          "uniquePlayers": 0,
-          "tickets": 44,
-          "prereleases": null
-        },
-        "path": "2 more events averaging at least 22 tickets."
+        "path": "33 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -262,8 +257,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 55,
-        "uniquePlayers": 96,
-        "tickets": 434,
+        "uniquePlayers": 98,
+        "tickets": 436,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -283,10 +278,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 66,
+          "tickets": 64,
           "prereleases": null
         },
-        "path": "66 more event tickets."
+        "path": "64 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -302,9 +297,9 @@
       "firstActivity": "2025-06-25T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 48,
-        "uniquePlayers": 62,
-        "tickets": 363,
+        "events": 49,
+        "uniquePlayers": 67,
+        "tickets": 369,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -322,12 +317,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 2,
+          "events": 1,
           "uniquePlayers": 0,
-          "tickets": 137,
+          "tickets": 131,
           "prereleases": null
         },
-        "path": "2 more events averaging at least 69 tickets."
+        "path": "1 more event averaging at least 131 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -345,7 +340,7 @@
       "metrics": {
         "events": 50,
         "uniquePlayers": 92,
-        "tickets": 322,
+        "tickets": 326,
         "prereleasesRun": 9,
         "eligiblePrereleases": null
       },
@@ -365,10 +360,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 178,
+          "tickets": 174,
           "prereleases": null
         },
-        "path": "178 more event tickets."
+        "path": "174 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -384,9 +379,9 @@
       "firstActivity": "2026-02-16T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 37,
+        "events": 38,
         "uniquePlayers": 56,
-        "tickets": 308,
+        "tickets": 314,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -404,12 +399,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 13,
+          "events": 12,
           "uniquePlayers": 0,
-          "tickets": 192,
+          "tickets": 186,
           "prereleases": null
         },
-        "path": "13 more events averaging at least 15 tickets."
+        "path": "12 more events averaging at least 16 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -425,9 +420,9 @@
       "firstActivity": "2025-08-17T21:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 31,
+        "events": 30,
         "uniquePlayers": 51,
-        "tickets": 257,
+        "tickets": 252,
         "prereleasesRun": 5,
         "eligiblePrereleases": null
       },
@@ -445,12 +440,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 19,
+          "events": 20,
           "uniquePlayers": 0,
-          "tickets": 243,
+          "tickets": 248,
           "prereleases": null
         },
-        "path": "19 more events averaging at least 13 tickets."
+        "path": "20 more events averaging at least 13 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -548,9 +543,9 @@
       "firstActivity": "2025-06-26T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 16,
+        "events": 17,
         "uniquePlayers": 63,
-        "tickets": 185,
+        "tickets": 191,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -568,12 +563,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 9,
+          "events": 8,
           "uniquePlayers": 0,
-          "tickets": 65,
+          "tickets": 59,
           "prereleases": null
         },
-        "path": "9 more events averaging at least 8 tickets."
+        "path": "8 more events averaging at least 8 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -589,9 +584,9 @@
       "firstActivity": "2026-07-21T22:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 24,
+        "events": 25,
         "uniquePlayers": 39,
-        "tickets": 180,
+        "tickets": 186,
         "prereleasesRun": 2,
         "eligiblePrereleases": null
       },
@@ -609,12 +604,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 1,
+          "events": 0,
           "uniquePlayers": 0,
-          "tickets": 70,
+          "tickets": 64,
           "prereleases": null
         },
-        "path": "1 more event averaging at least 70 tickets."
+        "path": "64 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -671,9 +666,9 @@
       "firstActivity": "2025-07-20T19:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 16,
+        "events": 15,
         "uniquePlayers": 85,
-        "tickets": 145,
+        "tickets": 139,
         "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
@@ -691,12 +686,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 9,
+          "events": 10,
           "uniquePlayers": 0,
-          "tickets": 105,
+          "tickets": 111,
           "prereleases": null
         },
-        "path": "9 more events averaging at least 12 tickets."
+        "path": "10 more events averaging at least 12 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -753,9 +748,9 @@
       "firstActivity": "2026-03-28T17:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 17,
+        "events": 16,
         "uniquePlayers": 60,
-        "tickets": 129,
+        "tickets": 125,
         "prereleasesRun": 5,
         "eligiblePrereleases": null
       },
@@ -773,12 +768,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 8,
+          "events": 9,
           "uniquePlayers": 0,
-          "tickets": 121,
+          "tickets": 125,
           "prereleases": null
         },
-        "path": "8 more events averaging at least 16 tickets."
+        "path": "9 more events averaging at least 14 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -835,9 +830,9 @@
       "firstActivity": "2025-07-13T17:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 12,
+        "events": 11,
         "uniquePlayers": 65,
-        "tickets": 119,
+        "tickets": 113,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -855,12 +850,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 13,
+          "events": 14,
           "uniquePlayers": 0,
-          "tickets": 131,
+          "tickets": 137,
           "prereleases": null
         },
-        "path": "13 more events averaging at least 11 tickets."
+        "path": "14 more events averaging at least 10 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -917,9 +912,9 @@
       "firstActivity": "2026-10-03T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 10,
-        "uniquePlayers": 37,
-        "tickets": 100,
+        "events": 11,
+        "uniquePlayers": 40,
+        "tickets": 108,
         "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
@@ -937,12 +932,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 15,
+          "events": 14,
           "uniquePlayers": 0,
-          "tickets": 150,
+          "tickets": 142,
           "prereleases": null
         },
-        "path": "15 more events averaging at least 10 tickets."
+        "path": "14 more events averaging at least 11 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1114,6 +1109,47 @@
       }
     },
     {
+      "storeId": 64874,
+      "gameStoreId": "18162fb2-9566-42f2-a74c-ad9e4a49d10e",
+      "name": "Card Bird Games",
+      "address": "4443 54th Ave N, St. Petersburg, FL 33714, USA",
+      "distanceMiles": 29.3,
+      "firstActivity": "2026-11-07T21:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 5,
+        "uniquePlayers": 23,
+        "tickets": 42,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 20,
+          "uniquePlayers": 2,
+          "tickets": 208,
+          "prereleases": null
+        },
+        "path": "20 more events averaging at least 11 tickets plus 2 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 64245,
       "gameStoreId": "ed00bf72-a0ef-4fce-932c-bdde85b92232",
       "name": "Theplayerclubtcgshop",
@@ -1148,47 +1184,6 @@
           "prereleases": null
         },
         "path": "20 more events averaging at least 11 tickets plus 2 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 64874,
-      "gameStoreId": "18162fb2-9566-42f2-a74c-ad9e4a49d10e",
-      "name": "Card Bird Games",
-      "address": "4443 54th Ave N, St. Petersburg, FL 33714, USA",
-      "distanceMiles": 29.3,
-      "firstActivity": "2026-11-07T21:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 4,
-        "uniquePlayers": 18,
-        "tickets": 30,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 21,
-          "uniquePlayers": 7,
-          "tickets": 220,
-          "prereleases": null
-        },
-        "path": "21 more events averaging at least 11 tickets plus 7 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1242,12 +1237,12 @@
       "name": "ISO Collectibles",
       "address": "4195 54th Ave N ste f, St. Petersburg, FL 33714, USA",
       "distanceMiles": 29.3,
-      "firstActivity": "2026-10-06T22:00:00+00:00",
+      "firstActivity": "2026-10-16T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 2,
-        "uniquePlayers": 12,
-        "tickets": 12,
+        "events": 1,
+        "uniquePlayers": 7,
+        "tickets": 7,
         "prereleasesRun": 1,
         "eligiblePrereleases": null
       },
@@ -1265,12 +1260,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 23,
-          "uniquePlayers": 13,
-          "tickets": 238,
+          "events": 24,
+          "uniquePlayers": 18,
+          "tickets": 243,
           "prereleases": null
         },
-        "path": "23 more events averaging at least 11 tickets plus 13 additional unique players."
+        "path": "24 more events averaging at least 11 tickets plus 18 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
