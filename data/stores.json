@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:59:45.998Z",
+  "generatedAt": "2026-12-14T07:21:50.962Z",
   "center": {
     "lat": 28.2441768,
     "lng": -82.7192671,
@@ -8,8 +8,8 @@
   "radiusMiles": 40,
   "defaultDisplayRadiusMiles": 20,
   "maxDisplayRadiusMiles": 40,
-  "metricStart": "2025-12-08",
-  "metricEnd": "2026-12-07",
+  "metricStart": "2025-12-15",
+  "metricEnd": "2026-12-14",
   "methodology": {
     "metricWindow": {
       "mode": "rollingDays",
@@ -31,8 +31,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 82,
-        "uniquePlayers": 97,
-        "tickets": 869,
+        "uniquePlayers": 96,
+        "tickets": 879,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -67,8 +67,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 53,
-        "uniquePlayers": 145,
-        "tickets": 703,
+        "uniquePlayers": 143,
+        "tickets": 694,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -102,9 +102,9 @@
       "firstActivity": "2025-06-20T10:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 51,
+        "events": 50,
         "uniquePlayers": 125,
-        "tickets": 554,
+        "tickets": 552,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -138,9 +138,9 @@
       "firstActivity": "2025-07-13T18:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 63,
-        "uniquePlayers": 93,
-        "tickets": 500,
+        "events": 69,
+        "uniquePlayers": 94,
+        "tickets": 541,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -174,14 +174,14 @@
       "firstActivity": "2025-11-01T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 52,
-        "uniquePlayers": 381,
-        "tickets": 491,
+        "events": 56,
+        "uniquePlayers": 417,
+        "tickets": 527,
         "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
       "tier": {
-        "tier": "Standard",
+        "tier": "Legendary",
         "standardTarget": {
           "events": 25,
           "uniquePlayers": 25,
@@ -192,14 +192,9 @@
           "uniquePlayers": 50,
           "tickets": 500
         },
-        "nextTier": "Legendary",
-        "nextDeficits": {
-          "events": 0,
-          "uniquePlayers": 0,
-          "tickets": 9,
-          "prereleases": null
-        },
-        "path": "9 more event tickets."
+        "nextTier": null,
+        "nextDeficits": null,
+        "path": "Highest tier reached."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -215,9 +210,9 @@
       "firstActivity": "2025-07-11T01:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 53,
+        "events": 52,
         "uniquePlayers": 68,
-        "tickets": 467,
+        "tickets": 457,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -237,10 +232,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 33,
+          "tickets": 43,
           "prereleases": null
         },
-        "path": "33 more event tickets."
+        "path": "43 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -257,8 +252,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 55,
-        "uniquePlayers": 98,
-        "tickets": 436,
+        "uniquePlayers": 99,
+        "tickets": 437,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -278,10 +273,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 64,
+          "tickets": 63,
           "prereleases": null
         },
-        "path": "64 more event tickets."
+        "path": "63 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -298,8 +293,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 49,
-        "uniquePlayers": 67,
-        "tickets": 369,
+        "uniquePlayers": 65,
+        "tickets": 372,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -319,10 +314,10 @@
         "nextDeficits": {
           "events": 1,
           "uniquePlayers": 0,
-          "tickets": 131,
+          "tickets": 128,
           "prereleases": null
         },
-        "path": "1 more event averaging at least 131 tickets."
+        "path": "1 more event averaging at least 128 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -338,9 +333,9 @@
       "firstActivity": "2025-06-26T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 50,
-        "uniquePlayers": 92,
-        "tickets": 326,
+        "events": 49,
+        "uniquePlayers": 88,
+        "tickets": 319,
         "prereleasesRun": 9,
         "eligiblePrereleases": null
       },
@@ -358,12 +353,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 0,
+          "events": 1,
           "uniquePlayers": 0,
-          "tickets": 174,
+          "tickets": 181,
           "prereleases": null
         },
-        "path": "174 more event tickets."
+        "path": "1 more event averaging at least 181 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -379,9 +374,9 @@
       "firstActivity": "2026-02-16T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 38,
-        "uniquePlayers": 56,
-        "tickets": 314,
+        "events": 39,
+        "uniquePlayers": 57,
+        "tickets": 318,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -399,12 +394,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 12,
+          "events": 11,
           "uniquePlayers": 0,
-          "tickets": 186,
+          "tickets": 182,
           "prereleases": null
         },
-        "path": "12 more events averaging at least 16 tickets."
+        "path": "11 more events averaging at least 17 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -535,47 +530,6 @@
       }
     },
     {
-      "storeId": 3834,
-      "gameStoreId": "7721f8d2-cc30-4b59-9df6-e9ddcfde0fe3",
-      "name": "Phoenix Emporium Games & Collectibles",
-      "address": "2139 Drew Street, Clearwater, FL, 33765, US",
-      "distanceMiles": 19.2,
-      "firstActivity": "2025-06-26T23:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 17,
-        "uniquePlayers": 63,
-        "tickets": 191,
-        "prereleasesRun": 4,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 8,
-          "uniquePlayers": 0,
-          "tickets": 59,
-          "prereleases": null
-        },
-        "path": "8 more events averaging at least 8 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 54794,
       "gameStoreId": "71890d54-34df-4096-bfad-610a0b9cfe49",
       "name": "Brick City Bricks",
@@ -584,9 +538,9 @@
       "firstActivity": "2026-07-21T22:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 25,
+        "events": 26,
         "uniquePlayers": 39,
-        "tickets": 186,
+        "tickets": 194,
         "prereleasesRun": 2,
         "eligiblePrereleases": null
       },
@@ -606,10 +560,51 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 64,
+          "tickets": 56,
           "prereleases": null
         },
-        "path": "64 more event tickets."
+        "path": "56 more event tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 3834,
+      "gameStoreId": "7721f8d2-cc30-4b59-9df6-e9ddcfde0fe3",
+      "name": "Phoenix Emporium Games & Collectibles",
+      "address": "2139 Drew Street, Clearwater, FL, 33765, US",
+      "distanceMiles": 19.2,
+      "firstActivity": "2025-06-26T23:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 16,
+        "uniquePlayers": 61,
+        "tickets": 176,
+        "prereleasesRun": 4,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 9,
+          "uniquePlayers": 0,
+          "tickets": 74,
+          "prereleases": null
+        },
+        "path": "9 more events averaging at least 9 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -625,9 +620,9 @@
       "firstActivity": "2025-08-02T16:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 13,
-        "uniquePlayers": 52,
-        "tickets": 156,
+        "events": 11,
+        "uniquePlayers": 48,
+        "tickets": 136,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -645,53 +640,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 12,
+          "events": 14,
           "uniquePlayers": 0,
-          "tickets": 94,
+          "tickets": 114,
           "prereleases": null
         },
-        "path": "12 more events averaging at least 8 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 4476,
-      "gameStoreId": "672694f9-c61e-4487-b3c3-7a18608b18fa",
-      "name": "Sunshine Games",
-      "address": "13316 Telecom Drive, Tampa, FL, 33637, US",
-      "distanceMiles": 24.2,
-      "firstActivity": "2025-07-20T19:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 15,
-        "uniquePlayers": 85,
-        "tickets": 139,
-        "prereleasesRun": 6,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 10,
-          "uniquePlayers": 0,
-          "tickets": 111,
-          "prereleases": null
-        },
-        "path": "10 more events averaging at least 12 tickets."
+        "path": "14 more events averaging at least 9 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -733,6 +687,47 @@
           "prereleases": null
         },
         "path": "7 more events averaging at least 17 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 4476,
+      "gameStoreId": "672694f9-c61e-4487-b3c3-7a18608b18fa",
+      "name": "Sunshine Games",
+      "address": "13316 Telecom Drive, Tampa, FL, 33637, US",
+      "distanceMiles": 24.2,
+      "firstActivity": "2025-07-20T19:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 13,
+        "uniquePlayers": 83,
+        "tickets": 129,
+        "prereleasesRun": 6,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 12,
+          "uniquePlayers": 0,
+          "tickets": 121,
+          "prereleases": null
+        },
+        "path": "12 more events averaging at least 11 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -822,18 +817,18 @@
       }
     },
     {
-      "storeId": 1909,
-      "gameStoreId": "25ea9bdc-d113-4c15-bfc3-aa32b8c2a2e6",
-      "name": "Gamers Command LLC",
-      "address": "2130 West Brandon Boulevard, Suite 201, Brandon, FL, 33511, US",
-      "distanceMiles": 32.2,
-      "firstActivity": "2025-07-13T17:00:00+00:00",
+      "storeId": 65801,
+      "gameStoreId": "59b88077-5306-4967-9cef-70a42cff88be",
+      "name": "Treasure Trove Cards",
+      "address": "408 N Alexander St, Plant City, FL 33563, USA",
+      "distanceMiles": 38.8,
+      "firstActivity": "2026-10-03T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 11,
-        "uniquePlayers": 65,
-        "tickets": 113,
-        "prereleasesRun": 3,
+        "events": 12,
+        "uniquePlayers": 42,
+        "tickets": 119,
+        "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -850,12 +845,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 14,
+          "events": 13,
           "uniquePlayers": 0,
-          "tickets": 137,
+          "tickets": 131,
           "prereleases": null
         },
-        "path": "14 more events averaging at least 10 tickets."
+        "path": "13 more events averaging at least 11 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -904,18 +899,18 @@
       }
     },
     {
-      "storeId": 65801,
-      "gameStoreId": "59b88077-5306-4967-9cef-70a42cff88be",
-      "name": "Treasure Trove Cards",
-      "address": "408 N Alexander St, Plant City, FL 33563, USA",
-      "distanceMiles": 38.8,
-      "firstActivity": "2026-10-03T22:00:00+00:00",
+      "storeId": 1909,
+      "gameStoreId": "25ea9bdc-d113-4c15-bfc3-aa32b8c2a2e6",
+      "name": "Gamers Command LLC",
+      "address": "2130 West Brandon Boulevard, Suite 201, Brandon, FL, 33511, US",
+      "distanceMiles": 32.2,
+      "firstActivity": "2025-07-13T17:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 11,
-        "uniquePlayers": 40,
-        "tickets": 108,
-        "prereleasesRun": 0,
+        "events": 10,
+        "uniquePlayers": 63,
+        "tickets": 107,
+        "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -932,12 +927,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 14,
+          "events": 15,
           "uniquePlayers": 0,
-          "tickets": 142,
+          "tickets": 143,
           "prereleases": null
         },
-        "path": "14 more events averaging at least 11 tickets."
+        "path": "15 more events averaging at least 10 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -986,6 +981,129 @@
       }
     },
     {
+      "storeId": 53099,
+      "gameStoreId": "d8d85430-977d-448d-bc44-c19d547a9c1c",
+      "name": "Gambit Games",
+      "address": "4813 N Grady Ave, Tampa, FL 33614, USA",
+      "distanceMiles": 21.7,
+      "firstActivity": "2026-10-08T23:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 8,
+        "uniquePlayers": 38,
+        "tickets": 57,
+        "prereleasesRun": 1,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 17,
+          "uniquePlayers": 0,
+          "tickets": 193,
+          "prereleases": null
+        },
+        "path": "17 more events averaging at least 12 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 64874,
+      "gameStoreId": "18162fb2-9566-42f2-a74c-ad9e4a49d10e",
+      "name": "Card Bird Games",
+      "address": "4443 54th Ave N, St. Petersburg, FL 33714, USA",
+      "distanceMiles": 29.3,
+      "firstActivity": "2026-11-07T21:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 6,
+        "uniquePlayers": 31,
+        "tickets": 54,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 19,
+          "uniquePlayers": 0,
+          "tickets": 196,
+          "prereleases": null
+        },
+        "path": "19 more events averaging at least 11 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 19462,
+      "gameStoreId": "cba32aa7-3175-4e5d-a29b-ebc91bf3f697",
+      "name": "Pops N Son Collectibles",
+      "address": "6980 Park Blvd, Pinellas Park, FL, 33781, US",
+      "distanceMiles": 28,
+      "firstActivity": "2026-10-16T23:30:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 6,
+        "uniquePlayers": 21,
+        "tickets": 49,
+        "prereleasesRun": 1,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 19,
+          "uniquePlayers": 4,
+          "tickets": 201,
+          "prereleases": null
+        },
+        "path": "19 more events averaging at least 11 tickets plus 4 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 16751,
       "gameStoreId": "fb020d0d-f972-4809-b88d-71a2e5301494",
       "name": "JAC Games",
@@ -1027,129 +1145,6 @@
       }
     },
     {
-      "storeId": 53099,
-      "gameStoreId": "d8d85430-977d-448d-bc44-c19d547a9c1c",
-      "name": "Gambit Games",
-      "address": "4813 N Grady Ave, Tampa, FL 33614, USA",
-      "distanceMiles": 21.7,
-      "firstActivity": "2026-10-08T23:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 6,
-        "uniquePlayers": 38,
-        "tickets": 47,
-        "prereleasesRun": 1,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 19,
-          "uniquePlayers": 0,
-          "tickets": 203,
-          "prereleases": null
-        },
-        "path": "19 more events averaging at least 11 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 19462,
-      "gameStoreId": "cba32aa7-3175-4e5d-a29b-ebc91bf3f697",
-      "name": "Pops N Son Collectibles",
-      "address": "6980 Park Blvd, Pinellas Park, FL, 33781, US",
-      "distanceMiles": 28,
-      "firstActivity": "2026-10-16T23:30:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 5,
-        "uniquePlayers": 19,
-        "tickets": 43,
-        "prereleasesRun": 1,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 20,
-          "uniquePlayers": 6,
-          "tickets": 207,
-          "prereleases": null
-        },
-        "path": "20 more events averaging at least 11 tickets plus 6 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 64874,
-      "gameStoreId": "18162fb2-9566-42f2-a74c-ad9e4a49d10e",
-      "name": "Card Bird Games",
-      "address": "4443 54th Ave N, St. Petersburg, FL 33714, USA",
-      "distanceMiles": 29.3,
-      "firstActivity": "2026-11-07T21:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 5,
-        "uniquePlayers": 23,
-        "tickets": 42,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 20,
-          "uniquePlayers": 2,
-          "tickets": 208,
-          "prereleases": null
-        },
-        "path": "20 more events averaging at least 11 tickets plus 2 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 64245,
       "gameStoreId": "ed00bf72-a0ef-4fce-932c-bdde85b92232",
       "name": "Theplayerclubtcgshop",
@@ -1158,9 +1153,9 @@
       "firstActivity": "2026-09-26T20:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 5,
-        "uniquePlayers": 23,
-        "tickets": 34,
+        "events": 7,
+        "uniquePlayers": 24,
+        "tickets": 48,
         "prereleasesRun": 1,
         "eligiblePrereleases": null
       },
@@ -1178,12 +1173,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 20,
-          "uniquePlayers": 2,
-          "tickets": 216,
+          "events": 18,
+          "uniquePlayers": 1,
+          "tickets": 202,
           "prereleases": null
         },
-        "path": "20 more events averaging at least 11 tickets plus 2 additional unique players."
+        "path": "18 more events averaging at least 12 tickets plus 1 additional unique player."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1240,9 +1235,9 @@
       "firstActivity": "2026-10-16T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 1,
-        "uniquePlayers": 7,
-        "tickets": 7,
+        "events": 2,
+        "uniquePlayers": 11,
+        "tickets": 11,
         "prereleasesRun": 1,
         "eligiblePrereleases": null
       },
@@ -1260,12 +1255,53 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 24,
-          "uniquePlayers": 18,
-          "tickets": 243,
+          "events": 23,
+          "uniquePlayers": 14,
+          "tickets": 239,
           "prereleases": null
         },
-        "path": "24 more events averaging at least 11 tickets plus 18 additional unique players."
+        "path": "23 more events averaging at least 11 tickets plus 14 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 66001,
+      "gameStoreId": "33ceee63-1be8-4efa-b0b7-e2074504582d",
+      "name": "freaky boutiki",
+      "address": "4805 Gulf Blvd, St Pete Beach, FL 33706, USA",
+      "distanceMiles": 36,
+      "firstActivity": "2026-11-17T00:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 2,
+        "uniquePlayers": 5,
+        "tickets": 10,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 23,
+          "uniquePlayers": 20,
+          "tickets": 240,
+          "prereleases": null
+        },
+        "path": "23 more events averaging at least 11 tickets plus 20 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1282,8 +1318,8 @@
       "hasRecordedEvents": true,
       "metrics": {
         "events": 1,
-        "uniquePlayers": 7,
-        "tickets": 7,
+        "uniquePlayers": 4,
+        "tickets": 4,
         "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
@@ -1302,11 +1338,11 @@
         "nextTier": "Standard",
         "nextDeficits": {
           "events": 24,
-          "uniquePlayers": 18,
-          "tickets": 243,
+          "uniquePlayers": 21,
+          "tickets": 246,
           "prereleases": null
         },
-        "path": "24 more events averaging at least 11 tickets plus 18 additional unique players."
+        "path": "24 more events averaging at least 11 tickets plus 21 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1322,9 +1358,9 @@
       "firstActivity": "2025-06-15T06:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 1,
-        "uniquePlayers": 6,
-        "tickets": 6,
+        "events": 0,
+        "uniquePlayers": 0,
+        "tickets": 0,
         "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
@@ -1342,12 +1378,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 24,
-          "uniquePlayers": 19,
-          "tickets": 244,
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250,
           "prereleases": null
         },
-        "path": "24 more events averaging at least 11 tickets plus 19 additional unique players."
+        "path": "25 more events averaging at least 10 tickets plus 25 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1608,47 +1644,6 @@
       "distanceMiles": 33.2,
       "firstActivity": null,
       "hasRecordedEvents": false,
-      "metrics": {
-        "events": 0,
-        "uniquePlayers": 0,
-        "tickets": 0,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250,
-          "prereleases": null
-        },
-        "path": "25 more events averaging at least 10 tickets plus 25 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 66001,
-      "gameStoreId": "33ceee63-1be8-4efa-b0b7-e2074504582d",
-      "name": "freaky boutiki",
-      "address": "4805 Gulf Blvd, St Pete Beach, FL 33706, USA",
-      "distanceMiles": 36,
-      "firstActivity": "2026-11-17T00:00:00+00:00",
-      "hasRecordedEvents": true,
       "metrics": {
         "events": 0,
         "uniquePlayers": 0,
