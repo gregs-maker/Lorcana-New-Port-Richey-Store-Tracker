@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:21:50.962Z",
+  "generatedAt": "2026-12-15T04:00:53.206Z",
   "center": {
     "lat": 28.2441768,
     "lng": -82.7192671,
@@ -8,8 +8,8 @@
   "radiusMiles": 40,
   "defaultDisplayRadiusMiles": 20,
   "maxDisplayRadiusMiles": 40,
-  "metricStart": "2025-12-15",
-  "metricEnd": "2026-12-14",
+  "metricStart": "2025-12-16",
+  "metricEnd": "2026-12-15",
   "methodology": {
     "metricWindow": {
       "mode": "rollingDays",
@@ -130,18 +130,18 @@
       }
     },
     {
-      "storeId": 3565,
-      "gameStoreId": "be27ea97-dc18-4c20-b310-bde9342af556",
-      "name": "Nerdz With Money",
-      "address": "5157 Gall Boulevard, Zephyrhills, FL, 33542, US",
-      "distanceMiles": 32.7,
-      "firstActivity": "2025-07-13T18:00:00+00:00",
+      "storeId": 3439,
+      "gameStoreId": "cc12f2d0-ad34-4b00-81d8-fd69ab62e675",
+      "name": "M.O.E.’S Gaming Emporium",
+      "address": "5372 South Suncoast Boulevard, Homosassa, FL, 34446, US",
+      "distanceMiles": 38.5,
+      "firstActivity": "2025-11-01T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 69,
-        "uniquePlayers": 94,
-        "tickets": 541,
-        "prereleasesRun": 4,
+        "events": 58,
+        "uniquePlayers": 434,
+        "tickets": 544,
+        "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -166,18 +166,18 @@
       }
     },
     {
-      "storeId": 3439,
-      "gameStoreId": "cc12f2d0-ad34-4b00-81d8-fd69ab62e675",
-      "name": "M.O.E.’S Gaming Emporium",
-      "address": "5372 South Suncoast Boulevard, Homosassa, FL, 34446, US",
-      "distanceMiles": 38.5,
-      "firstActivity": "2025-11-01T22:00:00+00:00",
+      "storeId": 3565,
+      "gameStoreId": "be27ea97-dc18-4c20-b310-bde9342af556",
+      "name": "Nerdz With Money",
+      "address": "5157 Gall Boulevard, Zephyrhills, FL, 33542, US",
+      "distanceMiles": 32.7,
+      "firstActivity": "2025-07-13T18:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 56,
-        "uniquePlayers": 417,
-        "tickets": 527,
-        "prereleasesRun": 6,
+        "events": 69,
+        "uniquePlayers": 94,
+        "tickets": 541,
+        "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -1227,6 +1227,47 @@
       }
     },
     {
+      "storeId": 66001,
+      "gameStoreId": "33ceee63-1be8-4efa-b0b7-e2074504582d",
+      "name": "freaky boutiki",
+      "address": "4805 Gulf Blvd, St Pete Beach, FL 33706, USA",
+      "distanceMiles": 36,
+      "firstActivity": "2026-11-17T00:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 3,
+        "uniquePlayers": 5,
+        "tickets": 15,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 22,
+          "uniquePlayers": 20,
+          "tickets": 235,
+          "prereleases": null
+        },
+        "path": "22 more events averaging at least 11 tickets plus 20 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 24706,
       "gameStoreId": "4da74146-89d1-4e94-bbd2-f3118f4b6cc4",
       "name": "ISO Collectibles",
@@ -1261,47 +1302,6 @@
           "prereleases": null
         },
         "path": "23 more events averaging at least 11 tickets plus 14 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 66001,
-      "gameStoreId": "33ceee63-1be8-4efa-b0b7-e2074504582d",
-      "name": "freaky boutiki",
-      "address": "4805 Gulf Blvd, St Pete Beach, FL 33706, USA",
-      "distanceMiles": 36,
-      "firstActivity": "2026-11-17T00:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 2,
-        "uniquePlayers": 5,
-        "tickets": 10,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 23,
-          "uniquePlayers": 20,
-          "tickets": 240,
-          "prereleases": null
-        },
-        "path": "23 more events averaging at least 11 tickets plus 20 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
