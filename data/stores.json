@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:12:08.919Z",
+  "generatedAt": "2026-12-21T07:21:56.036Z",
   "center": {
     "lat": 28.2441768,
     "lng": -82.7192671,
@@ -8,8 +8,8 @@
   "radiusMiles": 40,
   "defaultDisplayRadiusMiles": 20,
   "maxDisplayRadiusMiles": 40,
-  "metricStart": "2025-12-16",
-  "metricEnd": "2026-12-15",
+  "metricStart": "2025-12-22",
+  "metricEnd": "2026-12-21",
   "methodology": {
     "metricWindow": {
       "mode": "rollingDays",
@@ -30,9 +30,9 @@
       "firstActivity": "2025-07-05T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 82,
-        "uniquePlayers": 96,
-        "tickets": 879,
+        "events": 81,
+        "uniquePlayers": 95,
+        "tickets": 880,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
       },
@@ -61,51 +61,15 @@
       "storeId": 16859,
       "gameStoreId": "c1e22bcf-d3b7-4ac1-8a3a-707ced9c7c0a",
       "name": "Warehouse 51 games",
-      "address": "38559, US Hwy 19 N, Palm Harbor, FL, 34684, US",
+      "address": "38559 US Hwy 19 N\nPALM HARBOR, FL 34684\nUNITED STATES",
       "distanceMiles": 8.5,
       "firstActivity": "2025-08-15T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 53,
+        "events": 52,
         "uniquePlayers": 143,
-        "tickets": 694,
+        "tickets": 687,
         "prereleasesRun": 3,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Legendary",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": null,
-        "nextDeficits": null,
-        "path": "Highest tier reached."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 974,
-      "gameStoreId": "63ad2546-9fc3-4440-a96c-63ff347a05be",
-      "name": "Cool Stuff Games Tampa",
-      "address": "10101 East Adamo Drive, Suite 601, Tampa, FL, 33619, US",
-      "distanceMiles": 31.2,
-      "firstActivity": "2025-06-20T10:30:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 50,
-        "uniquePlayers": 125,
-        "tickets": 552,
-        "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -133,14 +97,14 @@
       "storeId": 3439,
       "gameStoreId": "cc12f2d0-ad34-4b00-81d8-fd69ab62e675",
       "name": "M.O.E.’S Gaming Emporium",
-      "address": "5372 South Suncoast Boulevard, Homosassa, FL, 34446, US",
+      "address": "5372 South Suncoast Boulevard\nHOMOSASSA, FL 34446\nUNITED STATES",
       "distanceMiles": 38.5,
       "firstActivity": "2025-11-01T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 58,
-        "uniquePlayers": 434,
-        "tickets": 544,
+        "events": 60,
+        "uniquePlayers": 448,
+        "tickets": 558,
         "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
@@ -169,7 +133,7 @@
       "storeId": 3565,
       "gameStoreId": "be27ea97-dc18-4c20-b310-bde9342af556",
       "name": "Nerdz With Money",
-      "address": "5157 Gall Boulevard, Zephyrhills, FL, 33542, US",
+      "address": "5157 Gall Boulevard\nZEPHYRHILLS, FL 33542\nUNITED STATES",
       "distanceMiles": 32.7,
       "firstActivity": "2025-07-13T18:00:00+00:00",
       "hasRecordedEvents": true,
@@ -202,17 +166,58 @@
       }
     },
     {
+      "storeId": 974,
+      "gameStoreId": "63ad2546-9fc3-4440-a96c-63ff347a05be",
+      "name": "Cool Stuff Games Tampa",
+      "address": "10101 East Adamo Drive, Suite 601\nTAMPA, FL 33619\nUNITED STATES",
+      "distanceMiles": 31.2,
+      "firstActivity": "2025-06-20T10:30:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 49,
+        "uniquePlayers": 125,
+        "tickets": 545,
+        "prereleasesRun": 8,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Standard",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Legendary",
+        "nextDeficits": {
+          "events": 1,
+          "uniquePlayers": 0,
+          "tickets": 0,
+          "prereleases": null
+        },
+        "path": "1 more event."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 150,
       "gameStoreId": "76f0425a-f58b-4368-baf4-6ab6b20aee0a",
       "name": "Hyper Collectibles",
-      "address": "6347 Massachusetts Avenue, 6347 Massachusetts Ave new port Richey fl, New Port Richey, FL, 34653, US",
+      "address": "6347 Massachusetts Ave, New Port Richey, FL 34653, USA",
       "distanceMiles": 1.2,
       "firstActivity": "2025-07-11T01:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
         "events": 52,
-        "uniquePlayers": 68,
-        "tickets": 457,
+        "uniquePlayers": 67,
+        "tickets": 454,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -232,10 +237,10 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 43,
+          "tickets": 46,
           "prereleases": null
         },
-        "path": "43 more event tickets."
+        "path": "46 more event tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -246,13 +251,13 @@
       "storeId": 3563,
       "gameStoreId": "f0d01a4a-d848-41a2-ad64-89a6885776c2",
       "name": "Nerdy Needs",
-      "address": "733 West Lumsden Road, Brandon, FL, 33511, US",
+      "address": "733 West Lumsden Road\nBRANDON, FL 33511\nUNITED STATES",
       "distanceMiles": 34,
       "firstActivity": "2025-06-15T17:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
         "events": 55,
-        "uniquePlayers": 99,
+        "uniquePlayers": 100,
         "tickets": 437,
         "prereleasesRun": 4,
         "eligiblePrereleases": null
@@ -287,14 +292,14 @@
       "storeId": 4483,
       "gameStoreId": "c53885e4-9248-4d02-88c3-b793d46505df",
       "name": "Super Rare LLC",
-      "address": "210 South Kings Avenue, Suite L, Brandon, FL, 33511, US",
+      "address": "210 South Kings Avenue, Suite L\nBRANDON, FL 33511\nUNITED STATES",
       "distanceMiles": 33.6,
       "firstActivity": "2025-06-25T23:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 49,
+        "events": 48,
         "uniquePlayers": 65,
-        "tickets": 372,
+        "tickets": 368,
         "prereleasesRun": 8,
         "eligiblePrereleases": null
       },
@@ -312,12 +317,12 @@
         },
         "nextTier": "Legendary",
         "nextDeficits": {
-          "events": 1,
+          "events": 2,
           "uniquePlayers": 0,
-          "tickets": 128,
+          "tickets": 132,
           "prereleases": null
         },
-        "path": "1 more event averaging at least 128 tickets."
+        "path": "2 more events averaging at least 66 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -328,7 +333,7 @@
       "storeId": 392,
       "gameStoreId": "0aca62e3-f634-4faf-8c3e-a9eb5a5c9fb2",
       "name": "Beechboyz Comics LLC",
-      "address": "2214 University Square Mall, Tampa, FL, 33612, US",
+      "address": "2214 University Square Mall\nTAMPA, FL 33612\nUNITED STATES",
       "distanceMiles": 21.5,
       "firstActivity": "2025-06-26T23:00:00+00:00",
       "hasRecordedEvents": true,
@@ -448,99 +453,17 @@
       }
     },
     {
-      "storeId": 16263,
-      "gameStoreId": "6c932c6c-1177-4f53-8503-a589442db2b2",
-      "name": "Plot Armor Games",
-      "address": "3430 Deltona Boulevard, Spring Hill, FL, 34606, US",
-      "distanceMiles": 18.8,
-      "firstActivity": "2025-12-20T23:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 24,
-        "uniquePlayers": 52,
-        "tickets": 201,
-        "prereleasesRun": 4,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 1,
-          "uniquePlayers": 0,
-          "tickets": 49,
-          "prereleases": null
-        },
-        "path": "1 more event averaging at least 49 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 1444,
-      "gameStoreId": "475a9443-2e4f-4b95-b1f5-6752644ad509",
-      "name": "Emerald City Comics",
-      "address": "4902 113th Avenue North, Clearwater, FL, 33760, US",
-      "distanceMiles": 25.6,
-      "firstActivity": "2026-01-17T16:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 16,
-        "uniquePlayers": 60,
-        "tickets": 198,
-        "prereleasesRun": 3,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 9,
-          "uniquePlayers": 0,
-          "tickets": 52,
-          "prereleases": null
-        },
-        "path": "9 more events averaging at least 6 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 54794,
       "gameStoreId": "71890d54-34df-4096-bfad-610a0b9cfe49",
       "name": "Brick City Bricks",
-      "address": "107, E Reynolds St, Plant City, FL, 33563, US",
+      "address": "107 E Reynolds St\nPLANT CITY, FL 33563\nUNITED STATES",
       "distanceMiles": 39.6,
       "firstActivity": "2026-07-21T22:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 26,
+        "events": 27,
         "uniquePlayers": 39,
-        "tickets": 194,
+        "tickets": 202,
         "prereleasesRun": 2,
         "eligiblePrereleases": null
       },
@@ -560,10 +483,92 @@
         "nextDeficits": {
           "events": 0,
           "uniquePlayers": 0,
-          "tickets": 56,
+          "tickets": 48,
           "prereleases": null
         },
-        "path": "56 more event tickets."
+        "path": "48 more event tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 16263,
+      "gameStoreId": "6c932c6c-1177-4f53-8503-a589442db2b2",
+      "name": "Plot Armor Games",
+      "address": "3430 Deltona Boulevard\nSPRING HILL, FL 34606\nUNITED STATES",
+      "distanceMiles": 18.8,
+      "firstActivity": "2025-12-20T23:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 23,
+        "uniquePlayers": 51,
+        "tickets": 196,
+        "prereleasesRun": 4,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 2,
+          "uniquePlayers": 0,
+          "tickets": 54,
+          "prereleases": null
+        },
+        "path": "2 more events averaging at least 27 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 1444,
+      "gameStoreId": "475a9443-2e4f-4b95-b1f5-6752644ad509",
+      "name": "Emerald City Comics",
+      "address": "4902 113th Avenue North\nCLEARWATER, FL 33760\nUNITED STATES",
+      "distanceMiles": 25.6,
+      "firstActivity": "2026-01-17T16:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 15,
+        "uniquePlayers": 59,
+        "tickets": 186,
+        "prereleasesRun": 3,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 10,
+          "uniquePlayers": 0,
+          "tickets": 64,
+          "prereleases": null
+        },
+        "path": "10 more events averaging at least 7 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -574,7 +579,7 @@
       "storeId": 3834,
       "gameStoreId": "7721f8d2-cc30-4b59-9df6-e9ddcfde0fe3",
       "name": "Phoenix Emporium Games & Collectibles",
-      "address": "2139 Drew Street, Clearwater, FL, 33765, US",
+      "address": "2139 Drew Street\nCLEARWATER, FL 33765\nUNITED STATES",
       "distanceMiles": 19.2,
       "firstActivity": "2025-06-26T23:00:00+00:00",
       "hasRecordedEvents": true,
@@ -612,18 +617,18 @@
       }
     },
     {
-      "storeId": 1025,
-      "gameStoreId": "cf5b67d0-00f9-4c8c-9cc8-fb241ce7db9c",
-      "name": "Critical Hit Games St Petersburg",
-      "address": "11270 4th Street North, suite 218, St Petersburg, FL, 33716, US",
-      "distanceMiles": 26,
-      "firstActivity": "2025-08-02T16:00:00+00:00",
+      "storeId": 65801,
+      "gameStoreId": "59b88077-5306-4967-9cef-70a42cff88be",
+      "name": "Treasure Trove Cards",
+      "address": "408 N Alexander St, Plant City, FL 33563, USA",
+      "distanceMiles": 38.8,
+      "firstActivity": "2026-10-03T22:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 11,
-        "uniquePlayers": 48,
-        "tickets": 136,
-        "prereleasesRun": 3,
+        "events": 13,
+        "uniquePlayers": 42,
+        "tickets": 132,
+        "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -640,12 +645,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 14,
+          "events": 12,
           "uniquePlayers": 0,
-          "tickets": 114,
+          "tickets": 118,
           "prereleases": null
         },
-        "path": "14 more events averaging at least 9 tickets."
+        "path": "12 more events averaging at least 10 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -656,7 +661,7 @@
       "storeId": 2269,
       "gameStoreId": "847eb8db-f571-472a-b288-c89d228cf037",
       "name": "Grading TCG",
-      "address": "2260 Commercial Way, Spring Hill, FL, 34606, US",
+      "address": "2260 Commercial Way\nSPRING HILL, FL 34606\nUNITED STATES",
       "distanceMiles": 16.4,
       "firstActivity": "2025-06-14T22:00:00+00:00",
       "hasRecordedEvents": true,
@@ -694,17 +699,58 @@
       }
     },
     {
+      "storeId": 1025,
+      "gameStoreId": "cf5b67d0-00f9-4c8c-9cc8-fb241ce7db9c",
+      "name": "Critical Hit Games St Petersburg",
+      "address": "11270 4th Street North, suite 218\nST PETERSBURG, FL 33716\nUNITED STATES",
+      "distanceMiles": 26,
+      "firstActivity": "2025-08-02T16:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 10,
+        "uniquePlayers": 48,
+        "tickets": 131,
+        "prereleasesRun": 3,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 15,
+          "uniquePlayers": 0,
+          "tickets": 119,
+          "prereleases": null
+        },
+        "path": "15 more events averaging at least 8 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 4476,
       "gameStoreId": "672694f9-c61e-4487-b3c3-7a18608b18fa",
       "name": "Sunshine Games",
-      "address": "13316 Telecom Drive, Tampa, FL, 33637, US",
+      "address": "13316 Telecom Drive\nTAMPA, FL 33637\nUNITED STATES",
       "distanceMiles": 24.2,
       "firstActivity": "2025-07-20T19:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 13,
-        "uniquePlayers": 83,
-        "tickets": 129,
+        "events": 12,
+        "uniquePlayers": 82,
+        "tickets": 125,
         "prereleasesRun": 6,
         "eligiblePrereleases": null
       },
@@ -722,12 +768,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 12,
+          "events": 13,
           "uniquePlayers": 0,
-          "tickets": 121,
+          "tickets": 125,
           "prereleases": null
         },
-        "path": "12 more events averaging at least 11 tickets."
+        "path": "13 more events averaging at least 10 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -817,58 +863,17 @@
       }
     },
     {
-      "storeId": 65801,
-      "gameStoreId": "59b88077-5306-4967-9cef-70a42cff88be",
-      "name": "Treasure Trove Cards",
-      "address": "408 N Alexander St, Plant City, FL 33563, USA",
-      "distanceMiles": 38.8,
-      "firstActivity": "2026-10-03T22:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 12,
-        "uniquePlayers": 42,
-        "tickets": 119,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 13,
-          "uniquePlayers": 0,
-          "tickets": 131,
-          "prereleases": null
-        },
-        "path": "13 more events averaging at least 11 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 152,
       "gameStoreId": "73fc6c66-5213-432e-bf87-aa8ca9d8bdfb",
       "name": "Alpha Quadrant Games",
-      "address": "3104 State Road 60, Valrico, FL, 33594, US",
+      "address": "3104 State Road 60\nVALRICO, FL 33594\nUNITED STATES",
       "distanceMiles": 36.4,
       "firstActivity": "2025-10-26T19:00:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 16,
+        "events": 15,
         "uniquePlayers": 52,
-        "tickets": 112,
+        "tickets": 108,
         "prereleasesRun": 3,
         "eligiblePrereleases": null
       },
@@ -886,12 +891,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 9,
+          "events": 10,
           "uniquePlayers": 0,
-          "tickets": 138,
+          "tickets": 142,
           "prereleases": null
         },
-        "path": "9 more events averaging at least 16 tickets."
+        "path": "10 more events averaging at least 15 tickets."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -902,7 +907,7 @@
       "storeId": 1909,
       "gameStoreId": "25ea9bdc-d113-4c15-bfc3-aa32b8c2a2e6",
       "name": "Gamers Command LLC",
-      "address": "2130 West Brandon Boulevard, Suite 201, Brandon, FL, 33511, US",
+      "address": "2130 West Brandon Boulevard, Suite 201\nBRANDON, FL 33511\nUNITED STATES",
       "distanceMiles": 32.2,
       "firstActivity": "2025-07-13T17:00:00+00:00",
       "hasRecordedEvents": true,
@@ -940,10 +945,51 @@
       }
     },
     {
+      "storeId": 64874,
+      "gameStoreId": "18162fb2-9566-42f2-a74c-ad9e4a49d10e",
+      "name": "Card Bird Games",
+      "address": "4443 54th Ave N, St. Petersburg, FL 33714, USA",
+      "distanceMiles": 29.3,
+      "firstActivity": "2026-11-07T21:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 8,
+        "uniquePlayers": 36,
+        "tickets": 70,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 17,
+          "uniquePlayers": 0,
+          "tickets": 180,
+          "prereleases": null
+        },
+        "path": "17 more events averaging at least 11 tickets."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 869,
       "gameStoreId": "9a122235-4043-490a-b001-481a47c6ca3c",
       "name": "Coliseum of Comics New Tampa",
-      "address": "19402 Bruce B Downs Boulevard, Tampa, FL, 33647, US",
+      "address": "19402 Bruce B Downs Boulevard\nTAMPA, FL 33647\nUNITED STATES",
       "distanceMiles": 23.2,
       "firstActivity": "2025-07-13T16:30:00+00:00",
       "hasRecordedEvents": true,
@@ -1022,58 +1068,17 @@
       }
     },
     {
-      "storeId": 64874,
-      "gameStoreId": "18162fb2-9566-42f2-a74c-ad9e4a49d10e",
-      "name": "Card Bird Games",
-      "address": "4443 54th Ave N, St. Petersburg, FL 33714, USA",
-      "distanceMiles": 29.3,
-      "firstActivity": "2026-11-07T21:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 6,
-        "uniquePlayers": 31,
-        "tickets": 54,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 19,
-          "uniquePlayers": 0,
-          "tickets": 196,
-          "prereleases": null
-        },
-        "path": "19 more events averaging at least 11 tickets."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
       "storeId": 19462,
       "gameStoreId": "cba32aa7-3175-4e5d-a29b-ebc91bf3f697",
       "name": "Pops N Son Collectibles",
-      "address": "6980 Park Blvd, Pinellas Park, FL, 33781, US",
+      "address": "6980 Park Blvd\nST. PETERSBURG, FL 33781\nUNITED STATES",
       "distanceMiles": 28,
       "firstActivity": "2026-10-16T23:30:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
-        "events": 6,
-        "uniquePlayers": 21,
-        "tickets": 49,
+        "events": 7,
+        "uniquePlayers": 22,
+        "tickets": 54,
         "prereleasesRun": 1,
         "eligiblePrereleases": null
       },
@@ -1091,12 +1096,12 @@
         },
         "nextTier": "Standard",
         "nextDeficits": {
-          "events": 19,
-          "uniquePlayers": 4,
-          "tickets": 201,
+          "events": 18,
+          "uniquePlayers": 3,
+          "tickets": 196,
           "prereleases": null
         },
-        "path": "19 more events averaging at least 11 tickets plus 4 additional unique players."
+        "path": "18 more events averaging at least 11 tickets plus 3 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1148,7 +1153,7 @@
       "storeId": 64245,
       "gameStoreId": "ed00bf72-a0ef-4fce-932c-bdde85b92232",
       "name": "Theplayerclubtcgshop",
-      "address": "1343 oakfield dr, Brandon , FL, 33511, US",
+      "address": "1343 Oakfield Dr, Brandon, FL 33511, USA",
       "distanceMiles": 33.2,
       "firstActivity": "2026-09-26T20:30:00+00:00",
       "hasRecordedEvents": true,
@@ -1186,10 +1191,92 @@
       }
     },
     {
+      "storeId": 24706,
+      "gameStoreId": "4da74146-89d1-4e94-bbd2-f3118f4b6cc4",
+      "name": "ISO Collectibles",
+      "address": "4195 54th Ave N f, St. Petersburg, FL 33714, USA",
+      "distanceMiles": 29.3,
+      "firstActivity": "2026-10-16T22:00:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 4,
+        "uniquePlayers": 13,
+        "tickets": 20,
+        "prereleasesRun": 1,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 21,
+          "uniquePlayers": 12,
+          "tickets": 230,
+          "prereleases": null
+        },
+        "path": "21 more events averaging at least 11 tickets plus 12 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
+      "storeId": 66001,
+      "gameStoreId": "33ceee63-1be8-4efa-b0b7-e2074504582d",
+      "name": "freaky boutiki",
+      "address": "4805 Gulf Blvd, St Pete Beach, FL 33706, USA",
+      "distanceMiles": 36,
+      "firstActivity": "2026-12-11T17:30:00+00:00",
+      "hasRecordedEvents": true,
+      "metrics": {
+        "events": 4,
+        "uniquePlayers": 5,
+        "tickets": 19,
+        "prereleasesRun": 0,
+        "eligiblePrereleases": null
+      },
+      "tier": {
+        "tier": "Welcome",
+        "standardTarget": {
+          "events": 25,
+          "uniquePlayers": 25,
+          "tickets": 250
+        },
+        "legendaryTarget": {
+          "events": 50,
+          "uniquePlayers": 50,
+          "tickets": 500
+        },
+        "nextTier": "Standard",
+        "nextDeficits": {
+          "events": 21,
+          "uniquePlayers": 20,
+          "tickets": 231,
+          "prereleases": null
+        },
+        "path": "21 more events averaging at least 11 tickets plus 20 additional unique players."
+      },
+      "dataQuality": {
+        "registrationFailures": 0,
+        "prereleaseEligibilityKnown": false
+      }
+    },
+    {
       "storeId": 56753,
       "gameStoreId": "b551f87d-32c1-43cd-ae25-16bbaec6e284",
       "name": "Coastal Cards Downtown St Petersburg",
-      "address": "2201, 1st Ave S, St. Petersburg, FL, 33712, US",
+      "address": "2201 1st Ave S\nST. PETERSBURG, FL 33712\nUNITED STATES",
       "distanceMiles": 32.9,
       "firstActivity": "2026-09-19T21:00:00+00:00",
       "hasRecordedEvents": true,
@@ -1227,59 +1314,18 @@
       }
     },
     {
-      "storeId": 66001,
-      "gameStoreId": "33ceee63-1be8-4efa-b0b7-e2074504582d",
-      "name": "freaky boutiki",
-      "address": "4805 Gulf Blvd, St Pete Beach, FL 33706, USA",
-      "distanceMiles": 36,
-      "firstActivity": "2026-11-17T00:00:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 3,
-        "uniquePlayers": 5,
-        "tickets": 15,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 22,
-          "uniquePlayers": 20,
-          "tickets": 235,
-          "prereleases": null
-        },
-        "path": "22 more events averaging at least 11 tickets plus 20 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 24706,
-      "gameStoreId": "4da74146-89d1-4e94-bbd2-f3118f4b6cc4",
-      "name": "ISO Collectibles",
-      "address": "4195 54th Ave N ste f, St. Petersburg, FL 33714, USA",
-      "distanceMiles": 29.3,
-      "firstActivity": "2026-10-16T22:00:00+00:00",
+      "storeId": 3869,
+      "gameStoreId": "5f146ce0-e43c-49ef-adf4-30e1e16981ed",
+      "name": "Plant City Card Shop",
+      "address": "111 South Collins Street\nPLANT CITY, FL 33563\nUNITED STATES",
+      "distanceMiles": 39.6,
+      "firstActivity": "2025-07-05T16:05:00+00:00",
       "hasRecordedEvents": true,
       "metrics": {
         "events": 2,
-        "uniquePlayers": 11,
-        "tickets": 11,
-        "prereleasesRun": 1,
+        "uniquePlayers": 7,
+        "tickets": 8,
+        "prereleasesRun": 0,
         "eligiblePrereleases": null
       },
       "tier": {
@@ -1297,52 +1343,11 @@
         "nextTier": "Standard",
         "nextDeficits": {
           "events": 23,
-          "uniquePlayers": 14,
-          "tickets": 239,
+          "uniquePlayers": 18,
+          "tickets": 242,
           "prereleases": null
         },
-        "path": "23 more events averaging at least 11 tickets plus 14 additional unique players."
-      },
-      "dataQuality": {
-        "registrationFailures": 0,
-        "prereleaseEligibilityKnown": false
-      }
-    },
-    {
-      "storeId": 3869,
-      "gameStoreId": "5f146ce0-e43c-49ef-adf4-30e1e16981ed",
-      "name": "Plant City Card Shop",
-      "address": "111 South Collins Street, Plant City, FL, 33563, US",
-      "distanceMiles": 39.6,
-      "firstActivity": "2025-07-05T16:05:00+00:00",
-      "hasRecordedEvents": true,
-      "metrics": {
-        "events": 1,
-        "uniquePlayers": 4,
-        "tickets": 4,
-        "prereleasesRun": 0,
-        "eligiblePrereleases": null
-      },
-      "tier": {
-        "tier": "Welcome",
-        "standardTarget": {
-          "events": 25,
-          "uniquePlayers": 25,
-          "tickets": 250
-        },
-        "legendaryTarget": {
-          "events": 50,
-          "uniquePlayers": 50,
-          "tickets": 500
-        },
-        "nextTier": "Standard",
-        "nextDeficits": {
-          "events": 24,
-          "uniquePlayers": 21,
-          "tickets": 246,
-          "prereleases": null
-        },
-        "path": "24 more events averaging at least 11 tickets plus 21 additional unique players."
+        "path": "23 more events averaging at least 11 tickets plus 18 additional unique players."
       },
       "dataQuality": {
         "registrationFailures": 0,
@@ -1353,7 +1358,7 @@
       "storeId": 94,
       "gameStoreId": "2ff78c35-eedc-4209-97d1-f38d9a2f9066",
       "name": "Aetheria Arts LLC",
-      "address": "9409 U.S. 19, Suite 229, PORT RICHEY, FL, 34668, US",
+      "address": "9409 U.S. 19, Suite 229\nPORT RICHEY, FL 34668\nUNITED STATES",
       "distanceMiles": 2.9,
       "firstActivity": "2025-06-15T06:00:00+00:00",
       "hasRecordedEvents": true,
@@ -1394,7 +1399,7 @@
       "storeId": 18115,
       "gameStoreId": "06692188-b839-40fa-850a-16be6171267f",
       "name": "Wonder Water Sports Cards comics and Games ",
-      "address": "29113, US Hwy 19 N, Clearwater, FL, 33761, US",
+      "address": "29113 US Hwy 19 N\nCLEARWATER, FL 33761\nUNITED STATES",
       "distanceMiles": 14.4,
       "firstActivity": null,
       "hasRecordedEvents": false,
@@ -1476,7 +1481,7 @@
       "storeId": 17104,
       "gameStoreId": "6941865a-7f24-4946-b82e-0819dc5b7044",
       "name": "Ace Town N' Country",
-      "address": "7575, W Hillsborough Ave, Tampa, FL, 33615, US",
+      "address": "7575 W Hillsborough Ave\nTAMPA, FL 33615\nUNITED STATES",
       "distanceMiles": 19.5,
       "firstActivity": null,
       "hasRecordedEvents": false,
@@ -1517,7 +1522,7 @@
       "storeId": 3433,
       "gameStoreId": "82cb8dd1-046b-4a11-b9f6-ba090446fa05",
       "name": "M&M Video Games Tampa",
-      "address": "1548 East Fowler Avenue, Tampa, FL, 33612, US",
+      "address": "1548 East Fowler Avenue\nTAMPA, FL 33612\nUNITED STATES",
       "distanceMiles": 21.4,
       "firstActivity": null,
       "hasRecordedEvents": false,
@@ -1558,7 +1563,7 @@
       "storeId": 64154,
       "gameStoreId": "df3a7d7b-fb16-48f3-9eab-89c6a17da9b0",
       "name": "Sunshine Games 13412",
-      "address": "13412 Tele Com Drive, Tampa, FL, 33637, US",
+      "address": "13412 Telecom Drive\nTEMPLE TERRACE, FL 33637\nUNITED STATES",
       "distanceMiles": 24.2,
       "firstActivity": null,
       "hasRecordedEvents": false,
@@ -1599,7 +1604,7 @@
       "storeId": 5008,
       "gameStoreId": "096641e8-4921-49f0-b69e-0db212247bda",
       "name": "Titan Cards and Games",
-      "address": "4930 Park Boulevard, 4, Pinellas Park, FL, 33781, US",
+      "address": "4930 Park Blvd Unit 4, Pinellas Park, FL 33781, USA",
       "distanceMiles": 28,
       "firstActivity": null,
       "hasRecordedEvents": false,
@@ -1681,7 +1686,7 @@
       "storeId": 436,
       "gameStoreId": "40c4a7dd-5240-4d15-992f-f59a706f4591",
       "name": "Black Flag Gaming Company",
-      "address": "173 East Bloomingdale Avenue, Brandon, FL, 33511, US",
+      "address": "173 East Bloomingdale Avenue\nBRANDON, FL 33511\nUNITED STATES",
       "distanceMiles": 36,
       "firstActivity": null,
       "hasRecordedEvents": false,
